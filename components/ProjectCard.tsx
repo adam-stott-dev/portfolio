@@ -12,6 +12,7 @@ interface Project {
   screenshot: string
   href?: string
   live?: string
+  liveLabel?: string
 }
 
 export default function ProjectCard({ project }: { project: Project }) {
@@ -64,7 +65,7 @@ export default function ProjectCard({ project }: { project: Project }) {
               className={cn(buttonVariants({ size: "sm" }))}
             >
               <ExternalLink className="size-3.5" />
-              Live Demo
+              {project.liveLabel ?? "Live Demo"}
             </a>
           )}
         </div>
