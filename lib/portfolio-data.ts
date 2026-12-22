@@ -26,7 +26,10 @@ export const portfolioData = {
     "PostgreSQL",
     "Data Engineering",
     "ETL",
-    "Graph Analytics"
+    "Graph Analytics",
+    "Kotlin",
+    "Android",
+    "Terraform",
   ],
   projects: [
     {
@@ -39,6 +42,16 @@ export const portfolioData = {
       liveLabel: "Visit Site",
     },
     {
+      title: "Website Framework",
+      description:
+        "A framework for starting new websites in minutes: Astro pages on S3 behind Cloudflare, a typed Lambda API, Terraform for every environment and deploys from GitHub Actions. Hosting is pay as you go, so an idle site costs pennies.",
+      tags: ["TypeScript", "Astro", "AWS", "Lambda", "Terraform", "Cloudflare", "GitHub Actions"],
+      screenshot: "/screenshots/website-framework.png",
+      href: "https://github.com/adam-stott-dev/website-framework",
+      live: "https://adam-stott-dev.github.io/website-framework/",
+      liveLabel: "Documentation",
+    },
+    {
       title: "Commute Planner",
       description:
         "Finds the quickest way into work across Greater Manchester by comparing Metrolink park and ride with driving, ranked on live traffic, tram timetables and cost. Includes a documented public REST API.",
@@ -47,6 +60,14 @@ export const portfolioData = {
       href: "https://github.com/adam-stott-dev/commute-planner",
       live: "https://commuter.galactic-cloud.uk/docs",
       liveLabel: "API Docs",
+    },
+    {
+      title: "TV Spotlight",
+      description:
+        "A voice-first search popup for Android TV, like Spotlight on a Mac. It finds installed apps and films and TV from TMDB, shows which of your streaming apps has each title, and opens it there.",
+      tags: ["Kotlin", "Android TV", "Voice Search", "TMDB API", "GitHub Actions"],
+      screenshot: "/screenshots/tv-spotlight.png",
+      href: "https://github.com/adam-stott-dev/TV-Spotlight",
     },
     {
       title: "Eufy TV Doorbell",
